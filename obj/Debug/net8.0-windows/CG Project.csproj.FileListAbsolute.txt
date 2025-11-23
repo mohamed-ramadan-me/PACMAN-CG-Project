@@ -1,0 +1,81 @@
+C:\Users\Administrator\Desktop\CG\CG Project\bin\Debug\net8.0-windows\CG Project.exe
+C:\Users\Administrator\Desktop\CG\CG Project\bin\Debug\net8.0-windows\CG Project.deps.json
+C:\Users\Administrator\Desktop\CG\CG Project\bin\Debug\net8.0-windows\CG Project.runtimeconfig.json
+C:\Users\Administrator\Desktop\CG\CG Project\bin\Debug\net8.0-windows\CG Project.dll
+C:\Users\Administrator\Desktop\CG\CG Project\bin\Debug\net8.0-windows\CG Project.pdb
+C:\Users\Administrator\Desktop\CG\CG Project\obj\Debug\net8.0-windows\CG Project.csproj.GenerateResource.cache
+C:\Users\Administrator\Desktop\CG\CG Project\obj\Debug\net8.0-windows\CG Project.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Administrator\Desktop\CG\CG Project\obj\Debug\net8.0-windows\CG Project.AssemblyInfoInputs.cache
+C:\Users\Administrator\Desktop\CG\CG Project\obj\Debug\net8.0-windows\CG Project.AssemblyInfo.cs
+C:\Users\Administrator\Desktop\CG\CG Project\obj\Debug\net8.0-windows\CG Project.csproj.CoreCompileInputs.cache
+C:\Users\Administrator\Desktop\CG\CG Project\obj\Debug\net8.0-windows\CG Project.dll
+C:\Users\Administrator\Desktop\CG\CG Project\obj\Debug\net8.0-windows\refint\CG Project.dll
+C:\Users\Administrator\Desktop\CG\CG Project\obj\Debug\net8.0-windows\CG Project.pdb
+C:\Users\Administrator\Desktop\CG\CG Project\obj\Debug\net8.0-windows\CG Project.genruntimeconfig.cache
+C:\Users\Administrator\Desktop\CG\CG Project\obj\Debug\net8.0-windows\ref\CG Project.dll
+C:\Users\Administrator\Desktop\CG\CG Project\obj\Debug\net8.0-windows\CG_Project.Properties.Resources.resources
+C:\Users\Administrator\Desktop\CG\CG Project\obj\Debug\net8.0-windows\CG_Project.Form1.resources
+C:\Users\Administrator\Desktop\CG\CG Project\obj\Debug\net8.0-windows\CG_Project.Form2.resources
+D:\C\Desktop\CG\CG Project\bin\Debug\net8.0-windows\CG Project.exe
+D:\C\Desktop\CG\CG Project\bin\Debug\net8.0-windows\CG Project.deps.json
+D:\C\Desktop\CG\CG Project\bin\Debug\net8.0-windows\CG Project.runtimeconfig.json
+D:\C\Desktop\CG\CG Project\bin\Debug\net8.0-windows\CG Project.dll
+D:\C\Desktop\CG\CG Project\bin\Debug\net8.0-windows\CG Project.pdb
+D:\C\Desktop\CG\CG Project\obj\Debug\net8.0-windows\CG_Project.Form1.resources
+D:\C\Desktop\CG\CG Project\obj\Debug\net8.0-windows\CG_Project.Form2.resources
+D:\C\Desktop\CG\CG Project\obj\Debug\net8.0-windows\CG_Project.Properties.Resources.resources
+D:\C\Desktop\CG\CG Project\obj\Debug\net8.0-windows\CG Project.csproj.GenerateResource.cache
+D:\C\Desktop\CG\CG Project\obj\Debug\net8.0-windows\CG Project.GeneratedMSBuildEditorConfig.editorconfig
+D:\C\Desktop\CG\CG Project\obj\Debug\net8.0-windows\CG Project.AssemblyInfoInputs.cache
+D:\C\Desktop\CG\CG Project\obj\Debug\net8.0-windows\CG Project.AssemblyInfo.cs
+D:\C\Desktop\CG\CG Project\obj\Debug\net8.0-windows\CG Project.csproj.CoreCompileInputs.cache
+D:\C\Desktop\CG\CG Project\obj\Debug\net8.0-windows\CG Project.dll
+D:\C\Desktop\CG\CG Project\obj\Debug\net8.0-windows\refint\CG Project.dll
+D:\C\Desktop\CG\CG Project\obj\Debug\net8.0-windows\CG Project.pdb
+D:\C\Desktop\CG\CG Project\obj\Debug\net8.0-windows\CG Project.genruntimeconfig.cache
+D:\C\Desktop\CG\CG Project\obj\Debug\net8.0-windows\ref\CG Project.dll
+D:\OpenGL\Project\CG Project 0.3\bin\Debug\net8.0-windows\CG Project.exe
+D:\OpenGL\Project\CG Project 0.3\bin\Debug\net8.0-windows\CG Project.deps.json
+D:\OpenGL\Project\CG Project 0.3\bin\Debug\net8.0-windows\CG Project.runtimeconfig.json
+D:\OpenGL\Project\CG Project 0.3\bin\Debug\net8.0-windows\CG Project.dll
+D:\OpenGL\Project\CG Project 0.3\bin\Debug\net8.0-windows\CG Project.pdb
+D:\OpenGL\Project\CG Project 0.3\obj\Debug\net8.0-windows\CG_Project.Form1.resources
+D:\OpenGL\Project\CG Project 0.3\obj\Debug\net8.0-windows\CG_Project.Form2.resources
+D:\OpenGL\Project\CG Project 0.3\obj\Debug\net8.0-windows\CG_Project.Properties.Resources.resources
+D:\OpenGL\Project\CG Project 0.3\obj\Debug\net8.0-windows\CG Project.csproj.GenerateResource.cache
+D:\OpenGL\Project\CG Project 0.3\obj\Debug\net8.0-windows\CG Project.GeneratedMSBuildEditorConfig.editorconfig
+D:\OpenGL\Project\CG Project 0.3\obj\Debug\net8.0-windows\CG Project.AssemblyInfoInputs.cache
+D:\OpenGL\Project\CG Project 0.3\obj\Debug\net8.0-windows\CG Project.AssemblyInfo.cs
+D:\OpenGL\Project\CG Project 0.3\obj\Debug\net8.0-windows\CG Project.csproj.CoreCompileInputs.cache
+D:\OpenGL\Project\CG Project 0.3\obj\Debug\net8.0-windows\CG Project.dll
+D:\OpenGL\Project\CG Project 0.3\obj\Debug\net8.0-windows\refint\CG Project.dll
+D:\OpenGL\Project\CG Project 0.3\obj\Debug\net8.0-windows\CG Project.pdb
+D:\OpenGL\Project\CG Project 0.3\obj\Debug\net8.0-windows\CG Project.genruntimeconfig.cache
+D:\OpenGL\Project\CG Project 0.3\obj\Debug\net8.0-windows\ref\CG Project.dll
+C:\Users\aatef\Desktop\CG\CG Project\bin\Debug\net8.0-windows\CG Project.exe
+C:\Users\aatef\Desktop\CG\CG Project\bin\Debug\net8.0-windows\CG Project.deps.json
+C:\Users\aatef\Desktop\CG\CG Project\bin\Debug\net8.0-windows\CG Project.runtimeconfig.json
+C:\Users\aatef\Desktop\CG\CG Project\bin\Debug\net8.0-windows\CG Project.dll
+C:\Users\aatef\Desktop\CG\CG Project\bin\Debug\net8.0-windows\CG Project.pdb
+C:\Users\aatef\Desktop\CG\CG Project\obj\Debug\net8.0-windows\CG_Project.Form1.resources
+C:\Users\aatef\Desktop\CG\CG Project\obj\Debug\net8.0-windows\CG_Project.Form2.resources
+C:\Users\aatef\Desktop\CG\CG Project\obj\Debug\net8.0-windows\CG_Project.Properties.Resources.resources
+C:\Users\aatef\Desktop\CG\CG Project\obj\Debug\net8.0-windows\CG Project.csproj.GenerateResource.cache
+C:\Users\aatef\Desktop\CG\CG Project\obj\Debug\net8.0-windows\CG Project.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\aatef\Desktop\CG\CG Project\obj\Debug\net8.0-windows\CG Project.AssemblyInfoInputs.cache
+C:\Users\aatef\Desktop\CG\CG Project\obj\Debug\net8.0-windows\CG Project.AssemblyInfo.cs
+C:\Users\aatef\Desktop\CG\CG Project\obj\Debug\net8.0-windows\CG Project.csproj.CoreCompileInputs.cache
+C:\Users\aatef\Desktop\CG\CG Project\obj\Debug\net8.0-windows\CG Project.dll
+C:\Users\aatef\Desktop\CG\CG Project\obj\Debug\net8.0-windows\refint\CG Project.dll
+C:\Users\aatef\Desktop\CG\CG Project\obj\Debug\net8.0-windows\CG Project.pdb
+C:\Users\aatef\Desktop\CG\CG Project\obj\Debug\net8.0-windows\CG Project.genruntimeconfig.cache
+C:\Users\aatef\Desktop\CG\CG Project\obj\Debug\net8.0-windows\ref\CG Project.dll
+C:\Users\aatef\Desktop\CG\CG Project\bin\Debug\net8.0-windows\NAudio.dll
+C:\Users\aatef\Desktop\CG\CG Project\bin\Debug\net8.0-windows\NAudio.Asio.dll
+C:\Users\aatef\Desktop\CG\CG Project\bin\Debug\net8.0-windows\NAudio.Core.dll
+C:\Users\aatef\Desktop\CG\CG Project\bin\Debug\net8.0-windows\NAudio.Midi.dll
+C:\Users\aatef\Desktop\CG\CG Project\bin\Debug\net8.0-windows\NAudio.Wasapi.dll
+C:\Users\aatef\Desktop\CG\CG Project\bin\Debug\net8.0-windows\NAudio.WinForms.dll
+C:\Users\aatef\Desktop\CG\CG Project\bin\Debug\net8.0-windows\NAudio.WinMM.dll
+C:\Users\aatef\Desktop\CG\CG Project\obj\Debug\net8.0-windows\CG Project.csproj.AssemblyReference.cache
+C:\Users\aatef\Desktop\CG\CG Project\obj\Debug\net8.0-windows\CG Project.csproj.Up2Date

@@ -1,0 +1,49 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <RootNamespace>CG_Project</RootNamespace>
+    <Nullable>enable</Nullable>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <ApplicationIcon>Beacon.ico</ApplicationIcon>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Remove="Resources\15 by 10 orthogonal maze.png" />
+    <None Remove="Resources\down.gif" />
+    <None Remove="Resources\Firefly-20241207001117.jpg" />
+    <None Remove="Resources\left.gif" />
+    <None Remove="Resources\pcmn_down.gif" />
+    <None Remove="Resources\pcmn_left.gif" />
+    <None Remove="Resources\pcmn_right.gif" />
+    <None Remove="Resources\pcmn_up.gif" />
+    <None Remove="Resources\right.gif" />
+    <None Remove="Resources\Up.gif" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Content Include="Beacon.ico" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="NAudio" Version="2.2.1" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Compile Update="Properties\Resources.Designer.cs">
+      <DesignTime>True</DesignTime>
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+  </ItemGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Update="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+  </ItemGroup>
+
+</Project>
